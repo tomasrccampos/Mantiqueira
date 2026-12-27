@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mantiqueira</title>
+<meta name="claude:search" content="Jogo de administração de fazenda em português, em pixel art vista de cima com janelas no estilo Windows 3.1. O jogador compra lotes, ara, planta 27 culturas brasileiras, cria animais, peixes e abelhas, cuida de solo, água e pragas, manda máquinas trabalhar, vende no mercado e negocia com o banco. Sucessor espiritual dos simuladores dos anos 90, na linha de SimFarm. Também: simulador rural, farm game, jogo de gestão.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head><body>
+<div id="app">
+ <div id="top"><div id="din">R$ 0</div><div id="data"></div><button id="cli" data-a="clima" aria-label="Previsão do tempo"></button><div id="vel" role="group" aria-label="Velocidade"></div></div>
+ <div id="fer" role="toolbar" aria-label="Ferramentas"></div>
+ <main id="mapa"><canvas id="cv" role="img" aria-label="Mapa do sítio"></canvas><div id="av" role="status"></div><div id="zoom"><button data-a="zoom+" aria-label="Aproximar">+</button><button data-a="zoom-" aria-label="Afastar">−</button></div><div id="leg" hidden></div><div id="opc" class="jan" hidden></div></main>
+ <div id="dir"><canvas id="mini" width="64" height="48" aria-label="Mapa geral"></canvas><div id="men"></div></div>
+ <div id="inf"><div id="txt" aria-live="polite"></div><button id="ficha" data-a="ficha" hidden>Ficha</button></div>
+</div>
+<div id="capa"><canvas id="cena" width="320" height="180"></canvas><div class="cx"><div><h1>Mantiqueira</h1></div><div class="bt" id="bt"></div></div></div>
+<div id="veu" hidden></div>
+<div id="fala" class="jan" role="dialog" hidden></div>
+<script src="js/dados.js"></script><script src="js/mundo.js"></script><script src="js/sim.js"></script><script src="js/animais.js"></script><script src="js/historias.js"></script><script src="js/vale.js"></script><script src="js/serra.js"></script><script src="js/hotel.js"></script><script src="js/editor.js"></script><script src="js/mst.js"></script><script src="js/genetica.js"></script><script src="js/fungos.js"></script><script src="js/eco.js"></script><script src="js/arte.js"></script><script src="js/som.js"></script><script src="js/salvar.js"></script><script src="js/tela.js"></script><script src="js/janelas.js"></script><script src="js/janelas2.js"></script><script src="js/capa.js"></script><script src="js/jogo.js"></script>
+</body></html>
